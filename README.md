@@ -1,4 +1,6 @@
-# 🌐 Nuevas Tendencias TIC en la Educación y la Sociedad Digital
+<img width="1536" height="878" alt="image" src="https://github.com/user-attachments/assets/7d3e4318-1f4c-4ee7-847a-4cba2d9d0d6a" />
+
+# 🌐 *Nuevas Tendencias TIC en la Educación y la Sociedad Digital*
 
 👥 **Grupo:**  ELINETH CAISAMO | IRIS RODRIGUEZ  |   LUIS RODRIGUEZ 
 
